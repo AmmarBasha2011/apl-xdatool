@@ -1,0 +1,20 @@
+{
+  "name": "xdatool",
+  "package": "xdatool",
+  "version": "1.0.0",
+  "title": "مكتبة xdatool — مكتبة xdatool للغة APL للغة APL",
+  "description": "مكتبة xdatool للغة APL. كلمات عربية للغة APL تلف حزمة xdatool.",
+  "entry": "xdatool_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "xdatool"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "xdatool"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-xdatool"
+}
